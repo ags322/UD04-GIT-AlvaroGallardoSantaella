@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Cambio desde main
+=======
+Cambio en linea 1 desde Rama_2 por AlvaroGallardo
+>>>>>>> Rama_2
